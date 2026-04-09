@@ -1,0 +1,43 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+
+# Test binary
+*.test
+
+# Output directory
+/dist
+
+# Object files
+*.o
+
+# Build output
+/bin/
+
+# Dependency directories
+vendor/
+
+# Go workspace file (Go 1.18+)
+.go/work/
+
+# Runtime files
+*.sum
+
+# Coverage output
+coverage.out
+coverage.html
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

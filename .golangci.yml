@@ -1,0 +1,37 @@
+go: "1.21"
+
+build:
+  tags:
+    - go1.21
+  ldflags:
+    - -s -w
+
+issues:
+  max-issues-per-linter: 0
+  max-same-issues: 0
+
+linters:
+  enable:
+    - gofmt
+    - govet
+    - errcheck
+    - gosimple
+    - goimports
+    - gocyclo
+    - gosec
+    - dupl
+    - staticcheck
+    - typecheck
+    - unused
+    - nolintlint
+
+linters-settings:
+  gocyclo:
+    min-complexity: 15
+  gosec:
+    excludes:
+      - G101
+      - G401
+
+run:
+  timeout: 5m
